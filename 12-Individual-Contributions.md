@@ -1,0 +1,7 @@
+# 12. Individual Team Member Contributions
+
+| Member | Assigned Features | Django App & Files | Responsibilities Completed |
+| :--- | :--- | :--- | :--- |
+| **1. Salman** | **DF-01** Floor Map & Table Sessions<br>**DF-02** Order Entry & Modification<br>**DF-03** Kitchen Display (KDS) & Ticket Bump | `floor_kitchen/` (`models.py`, `views.py`, `urls.py`, `admin.py`, `tests.py`), `templates/floor_kitchen/` | User stories, UI design, 4s live-polling partials, 12-min late SLA logic, 5 unit tests, `flake8` review, Sphinx docs. |
+| **2. Orin** | **DF-04** Reservations & Booking Timeline<br>**DF-05** Walk-in Waitlist & Best-Fit Seating<br>**DF-06** Menu Catalog & Category Management | `bookings_menu/` (`models.py`, `services.py`, `views.py`, `urls.py`, `admin.py`, `tests.py`), `templates/bookings_menu/` | User stories, UI design, Best-Fit Seating algorithm, reservation timeline, Customer Database & History, accessibility label fixes, 5 unit tests, `flake8` review, Sphinx docs. |
+| **3. Hasibul** | **DF-07** Itemized Billing & Partial/Due Payment<br>**DF-08** Menu Engineering Analytics & Yearly P&L<br>**DF-09** Daily Takings & Shift Summary | `billing_analytics/` (`models.py`, `services.py`, `views.py`, `urls.py`, `admin.py`, `tests.py`), `templates/billing_analytics/` | User stories, UI design, DB-level idempotent & Partial/Split/Due payment service, Canvas Yearly P&L & scatter charts, 5 unit tests, `flake8` review, Sphinx docs. |
